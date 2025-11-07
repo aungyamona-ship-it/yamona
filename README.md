@@ -1,0 +1,2 @@
+# yamona
+toy website
